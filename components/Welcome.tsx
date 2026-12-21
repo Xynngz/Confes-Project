@@ -13,8 +13,8 @@ const Welcome: React.FC<WelcomeProps> = ({ onEnter }) => {
 
   const checkAccess = () => {
     // A playful check - doesn't actually need to be secure, just adds "mystery"
-    // Let's assume the password is "sayang" or something similar, or just allow entry
-    if (password.toLowerCase().includes('Fisch') || password === 'Fisch') {
+    // Accept "fisch" in any casing, with extra spaces or words around it
+    if (password.toLowerCase().includes('fisch')) {
        onEnter();
     } else {
        setError(true);
